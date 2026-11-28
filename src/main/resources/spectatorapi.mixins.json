@@ -1,25 +1,26 @@
 {
-    "required": true,
-    "minVersion": "0.8",
-    "package": "xyz.crunchmunch.spectatorapi.mixin",
-    "compatibilityLevel": "JAVA_21",
-    "mixins": [
-        "AbstractBoatMixin",
-        "AngerManagementMixin",
-        "ChunkMapAccessor",
-        "EntityMixin",
-        "ExperienceOrbMixin",
-        "LookAtPlayerGoalMixin",
-        "NearestAttackableTargetGoalMixin",
-        "ProjectileUtilMixin",
-        "SculkSensorBlockEntityMixin",
-        "SculkSensorBlockEntityMixin$VibrationUserMixin",
-        "ServerEntityMixin",
-        "TrackedEntityAccessor"
-    ],
-    "client": [
-    ],
-    "injectors": {
-        "defaultRequire": 1
-    }
+  "required": true,
+  "minVersion": "0.8",
+  "package": "xyz.crunchmunch.spectatorapi.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractBoatMixin",
+    "AngerManagementMixin",
+    "ChunkMapAccessor",
+    "EntityMixin",
+    "ExperienceOrbMixin",
+    "LookAtPlayerGoalMixin",
+    "NearestAttackableTargetGoalMixin",
+    "ProjectileUtilMixin",
+    "SculkSensorBlockEntityMixin",
+    "SculkSensorBlockEntityMixin$VibrationUserMixin",
+    "ServerEntityMixin",
+    "ServerPlayerMixin",
+    "TrackedEntityAccessor"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
