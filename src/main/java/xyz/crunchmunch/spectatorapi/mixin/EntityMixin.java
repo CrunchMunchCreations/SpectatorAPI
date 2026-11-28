@@ -35,4 +35,12 @@ public abstract class EntityMixin {
 
         return !SpectatorAPI.isCustomSpectator(player);
     }
+
+    @WrapWithCondition(method = "applyEffectsFromBlocks(Ljava/util/List;)V", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/Block;stepOn(Lnet/minecraft/world/level/Level;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/entity/Entity;)V"))
+    private boolean disableStepOnIfSpectator(Block instance, Level level, BlockPos pos, BlockState onState, Entity entity) {
+        if (!((Object) this instanceof ServerPlayer player))
+            return true;
+
+        return !SpectatorAPI.isCustomSpectator(player);
+    }
 }
